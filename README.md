@@ -82,6 +82,7 @@ jobs:
 - [**pypi-release**](#pypi-release) — Release Python packages to PyPI or the internal registry via Release Please
 - [**commit-lint**](#commit-lint) — Lint commit messages using [commitlint](https://commitlint.js.org/)
 - [**lefthook**](#lefthook) — Run pre-commit code checks via [Lefthook](https://github.com/evilmartians/lefthook)
+- [**lockfile-report**](#lockfile-report) — Augment Renovate "lockfile maintenance" PRs with a comment summarizing the changed package versions
 - [**pre-commit**](#pre-commit) — Run code checks via [pre-commit](https://pre-commit.com/)
 - [**k8s-validation**](#k8s-validation) — Validate Kubernetes manifests using [kubeval](https://www.kubeval.com/)
 - [**k8s-tests**](#k8s-tests) — Run the `pytest`-based assertions over the generated Kubernetes manifests
