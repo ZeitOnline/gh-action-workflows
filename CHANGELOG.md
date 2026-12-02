@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.11.0](https://github.com/ZeitOnline/gh-action-workflows/compare/4.10.2...4.11.0) (2026-12-02)
+
+
+### Features
+
+* **lockfile-report:** initial implementation, because renovate does not have this, sigh ([#197](https://github.com/ZeitOnline/gh-action-workflows/issues/197)) ([c953aa9](https://github.com/ZeitOnline/gh-action-workflows/commit/c953aa9a13709b01901868472bc7fbe7657df686))
+
 ## [4.10.2](https://github.com/ZeitOnline/gh-action-workflows/compare/4.10.1...4.10.2) (2026-11-22)
 
 
