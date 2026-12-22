@@ -1,9 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "dependencyDashboard": true,
-  "lockFileMaintenance": { "enabled": true },
-  "schedule": ["before 5am every weekday"],
-  "enabledManagers": [
-    "github-actions"
+  "extends": [
+    "github>zeitonline/renovate-config//eng/default"
   ]
 }
